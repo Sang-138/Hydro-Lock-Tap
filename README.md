@@ -49,5 +49,11 @@ Hydro-Lock Tap automates the filling process by:
 - Mobile notifications.
 - Physical solenoid valve integration.
 
-## 👩‍💻 Project Status
+##  Project Status
 Simulation prototype developed using Wokwi.
+
+
+##  Circuit Diagram
+
+![Hydro-Lock Tap Circuit](https://1drv.ms/i/c/5c7d89a88f8402af/IQDlCyWb9kCmTbbNEWqL47VlAeE3llbBGGnMD1_CkYPtBoc?e=gprWK8)
+
