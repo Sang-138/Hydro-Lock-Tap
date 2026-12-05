@@ -55,5 +55,6 @@ Simulation prototype developed using Wokwi.
 
 ##  Circuit Diagram
 
-![Hydro-Lock Tap Circuit](https://1drv.ms/i/c/5c7d89a88f8402af/IQDlCyWb9kCmTbbNEWqL47VlAeE3llbBGGnMD1_CkYPtBoc?e=gprWK8)
+![Hydro-Lock Tap Circuit](<img width="776" height="505" alt="hydro-lock tap " src="https://github.com/user-attachments/assets/a3fdf880-e8e9-47db-9599-dc39b7a22528" />
+)
 
