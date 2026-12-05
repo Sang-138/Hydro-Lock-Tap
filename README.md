@@ -52,9 +52,8 @@ Hydro-Lock Tap automates the filling process by:
 ##  Project Status
 Simulation prototype developed using Wokwi.
 
-
 ##  Circuit Diagram
 
-![Hydro-Lock Tap Circuit](<img width="776" height="505" alt="hydro-lock tap " src="https://github.com/user-attachments/assets/a3fdf880-e8e9-47db-9599-dc39b7a22528" />
-)
+![Hydro-Lock Tap Circuit](<hydro-lock tap .jpeg>)
+
 
